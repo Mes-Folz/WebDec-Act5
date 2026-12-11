@@ -102,8 +102,8 @@ node tests/coffee-scene-check.cjs
 
 ## Project Team (BSCS-2B)
 
-- **Austria (Ace)** — Home page, shared navigation, mobile menu drawer, and light/dark theme toggle
+- **Camariosa (Ace)** — Home page, shared navigation, mobile menu drawer, and light/dark theme toggle
 - **Cadungan (Kurt)** — About Us page, Gallery page, and business research
 - **Cartagena (Fritz)** — Products & menu layout, categories, and item organization
-- **Camariosa (Francis)** — Interactive Order Atelier, WebGL 3D coffee customizer, and Vercel deployment
+- **Austria (Francis)** — Interactive Order Atelier, WebGL 3D coffee customizer, and Vercel deployment
 - **Garmino (Mesiah)** — Contact page validation, project documentation, and presentation coordination
