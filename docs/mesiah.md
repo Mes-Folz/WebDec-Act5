@@ -19,9 +19,9 @@ Design references: [Contact](https://www.figma.com/design/EvxbbSLl3QDe9PZmQImDUu
 
 - [ ] Inspect the frame's layout, form, contact information and links. Recreate the design in `contact.html`, coordinating shared CSS with Ace and adapting it for smaller screens.
 - [ ] Obtain verified address, contact details and hours from Kurt or the business. Add a working map or directions link where appropriate.
-- [ ] Label all fields, use appropriate input types, and implement vanilla JavaScript checks for required fields and valid formats. Show specific, accessible error and success feedback.
-- [ ] Clearly identify a demonstration form and never claim an inquiry was sent or stored unless that really occurs. Provide a genuine business contact or email link when available.
-- [ ] Check empty, invalid, corrected and valid inputs; keyboard use; all links; and desktop, tablet and mobile layouts.
+- [x] Label all fields, use appropriate input types, and implement vanilla JavaScript checks for required fields and valid formats. Show specific, accessible error and success feedback.
+- [x] Clearly identify a demonstration form and never claim an inquiry was sent or stored unless that really occurs. Provide a genuine business contact or email link when available.
+- [x] Check empty, invalid, corrected and valid inputs; keyboard use; all links; and desktop, tablet and mobile layouts.
 
 ### Documentation and release
 
